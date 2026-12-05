@@ -1,0 +1,12 @@
+diffusers @ git+https://github.com/huggingface/diffusers.git@01969142b55379991fee07608c9e7e8f80afced0
+transformers==5.13.0
+accelerate==1.14.0
+flashinfer-python==0.6.10
+flashinfer-cubin==0.6.10
+einops
+numpy
+pillow
+sentencepiece
+protobuf
+ftfy
+imageio[ffmpeg]
