@@ -9,13 +9,6 @@
 </p>
 
 <p align="center">
-  <img alt="Accepted at AAAI 2027" src="https://img.shields.io/badge/AAAI-2027-5B45B0">
-  <a href="https://arxiv.org/abs/2608.02504"><img alt="arXiv paper 2608.02504" src="https://img.shields.io/badge/arXiv-2608.02504-B31B1B"></a>
-  <a href="https://arxiv.org/pdf/2608.02504"><img alt="Paper PDF" src="https://img.shields.io/badge/Paper-PDF-2563EB"></a>
-  <a href="LICENSE"><img alt="Apache 2.0 license" src="https://img.shields.io/badge/License-Apache%202.0-2E7D32"></a>
-</p>
-
-<p align="center">
   <a href="#overview">Overview</a> ·
   <a href="#installation">Installation</a> ·
   <a href="#quick-start">Quick Start</a> ·
